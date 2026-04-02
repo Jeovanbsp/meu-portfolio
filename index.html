@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="pt-br">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    
+    <title>Jeovan Bispo | Web Developer & Designer</title>
+    <meta name="description" content="Portfólio de Jeovan Bispo. Desenvolvedor Web Full Stack focado em transformar lógicas complexas em experiências digitais modernas e de alto impacto.">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jeovan Bispo | Desenvolvedor Web">
+    <meta property="og:description" content="Desenvolvedor Web Full Stack criando soluções intuitivas. Confira meus projetos.">
+    <meta property="og:image" content="img/banner-seo.png">
+    
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#76d6d5", 
+                        "primary-container": "#008080", 
+                        "on-primary": "#00142b", 
+
+                        "surface": "#00142b", 
+                        "surface-container-low": "#001c3a", 
+                        "surface-container": "#012040", 
+                        "surface-container-high": "#0e2b4b", 
+                        "on-surface": "#d4e3ff", 
+                        "on-surface-variant": "#bdc9c8", 
+                        
+                        "outline-variant": "#3e4949", 
+                        "error": "#ffb4ab", 
+                        "tertiary": "#ffb692", 
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "mono": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "monospace"]
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background: rgba(47, 72, 106, 0.4);
+        }
+        .technical-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Ctext x='10' y='30' fill='%2376d6d5' fill-opacity='0.05' font-family='monospace' font-size='12'%3E%7B %7D%3C/text%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 selection:text-primary technical-bg min-h-screen">
+
+    <header class="fixed top-0 w-full bg-[#00142b]/90 backdrop-blur-xl z-50 border-b border-outline-variant/10">
+        <div class="max-w-screen-2xl mx-auto flex justify-between items-center px-4 md:px-6 lg:px-12 py-4">
+            <div class="text-lg md:text-xl font-black text-[#d4e3ff] tracking-tighter font-headline flex items-center gap-2 md:gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                <img src="img/logo.png" alt="Logo de Jeovan Bispo" class="h-8 md:h-10 w-auto">
+                <span>Jeovan Bispo</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="relative text-[#76d6d5] font-body font-bold text-sm uppercase tracking-widest pb-1 group" href="#">
+                    Home
+                    <span class="absolute bottom-0 left-0 w-full h-0.5 bg-[#76d6d5]"></span>
+                </a>
+                <a class="relative text-[#d4e3ff]/80 hover:text-[#76d6d5] font-body font-bold text-sm uppercase tracking-widest transition-colors duration-300 pb-1 group" href="#sobre">
+                    Sobre Mim
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#76d6d5] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a class="relative text-[#d4e3ff]/80 hover:text-[#76d6d5] font-body font-bold text-sm uppercase tracking-widest transition-colors duration-300 pb-1 group" href="#projetos">
+                    Portfólio
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#76d6d5] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a class="relative text-[#d4e3ff]/80 hover:text-[#76d6d5] font-body font-bold text-sm uppercase tracking-widest transition-colors duration-300 pb-1 group" href="#servicos">
+                    Serviços
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#76d6d5] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+            </nav>
+
+            <div class="flex items-center gap-4 text-[#76d6d5]">
+                <a href="https://github.com/Jeovanbsp" target="_blank" class="hover:bg-[#0e2b4b]/50 p-2 rounded transition-all cursor-pointer flex items-center justify-center">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="min-h-screen pt-24 md:pt-32 px-4 md:px-6 lg:px-12 overflow-x-hidden">
+        
+        <section class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 md:gap-12 items-center mb-20 md:mb-32">
+            <div class="lg:col-span-8 space-y-6 md:space-y-8 mt-8 md:mt-0">
+                <div class="inline-block px-4 py-1.5 rounded-full border border-outline-variant bg-surface-container-low font-body font-bold text-[10px] md:text-xs tracking-widest uppercase text-primary">
+                    Salvador, BA • Remoto ou Realocação (SC)
+                </div>
+                <h1 class="font-headline text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tighter leading-[1.1] text-white">
+                    Olá, eu sou Jeovan Bispo.<br>
+                    Desenvolvedor Web criando <span class="bg-gradient-to-r from-primary to-primary-container bg-clip-text text-transparent">Soluções Intuitivas.</span>
+                </h1>
+                <p class="text-base md:text-lg lg:text-xl text-on-surface-variant max-w-2xl font-body leading-relaxed">
+                    Estudante de Análise e Desenvolvimento de Sistemas (ADS). Focado em Full Stack com um olhar atento para o design de interfaces. Transformo lógicas complexas em experiências digitais modernas, eficientes e de alto impacto.
+                </p>
+                <div class="flex flex-col sm:flex-row flex-wrap gap-4 pt-4">
+                    <a href="#projetos" class="w-full sm:w-auto justify-center px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold font-body rounded-lg shadow-lg hover:brightness-110 active:scale-95 transition-all flex items-center gap-2">
+                        Ver Meus Projetos
+                        <svg class="w-4 h-4 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 16l-6-6h12z"/></svg>
+                    </a>
+                    <a href="docs/curriculo.pdf" target="_blank" class="w-full sm:w-auto justify-center px-8 py-4 bg-surface-container-high border border-outline-variant/30 text-white font-bold font-body rounded-lg hover:bg-surface-container-highest transition-all flex items-center gap-2">
+                        <svg class="w-5 h-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+                        Baixar Currículo
+                    </a>
+                    <a href="https://wa.me/5571987790138" target="_blank" class="w-full sm:w-auto text-center px-8 py-4 bg-transparent border border-primary/30 text-primary font-bold font-body rounded-lg hover:bg-primary/10 transition-all inline-block">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-4 relative mt-12 lg:mt-0 max-w-sm mx-auto w-full">
+                <div class="w-full aspect-square rounded-2xl bg-surface-container overflow-hidden relative border border-outline-variant/10 shadow-2xl">
+                    <img class="object-cover w-full h-full object-top" alt="Foto de Jeovan Bispo" src="img/Jeovan.jpg"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+                </div>
+                
+                <div class="absolute -bottom-4 -left-4 md:-bottom-6 md:-left-6 glass-effect p-4 md:p-6 rounded-xl border border-outline-variant/20 shadow-2xl max-w-[200px] md:max-w-[240px]">
+                    <div class="flex gap-2 mb-3">
+                        <div class="w-2.5 h-2.5 md:w-3 md:h-3 rounded-full bg-error"></div>
+                        <div class="w-2.5 h-2.5 md:w-3 md:h-3 rounded-full bg-tertiary"></div>
+                        <div class="w-2.5 h-2.5 md:w-3 md:h-3 rounded-full bg-primary"></div>
+                    </div>
+                    <code class="text-[10px] md:text-xs text-primary/80 font-mono leading-tight">
+                        const myStack = [<br/>
+                        &nbsp;&nbsp;"Vue.js", "Node.js",<br/>
+                        &nbsp;&nbsp;"TypeScript", "Python"<br/>
+                        ];
+                    </code>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="max-w-7xl mx-auto mb-12 md:mb-16 scroll-mt-32">
+            <div class="bg-surface-container-low border border-outline-variant/15 rounded-2xl p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -mr-20 -mt-20 pointer-events-none"></div>
+                
+                <div class="flex flex-col md:flex-row gap-8 md:gap-12 items-start relative z-10">
+                    <div class="md:w-1/3">
+                        <h2 class="font-headline text-3xl md:text-4xl font-bold text-white mb-4">Sobre Mim</h2>
+                        <div class="h-1 w-16 bg-primary mb-6"></div>
+                        <div class="font-body font-bold text-xs md:text-sm uppercase tracking-widest text-on-surface-variant">
+                            Unindo Gestão e Tecnologia
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-2/3 space-y-6 text-on-surface-variant font-body leading-relaxed text-base md:text-lg">
+                        <p>
+                            Atualmente cursando o 4º semestre de Análise e Desenvolvimento de Sistemas (ADS), minha jornada na tecnologia não se resume apenas a escrever linhas de código. Ela é impulsionada pela minha vivência prática no mundo corporativo.
+                        </p>
+                        <p>
+                            Atuando como Assistente Administrativo no <strong class="text-white">Hospital Português</strong>, desenvolvi uma visão crítica e analítica sobre como processos complexos e a logística de equipes funcionam na vida real. Essa experiência diária com a gestão hospitalar é o que me permite criar soluções tecnológicas que realmente fazem sentido para quem as utiliza.
+                        </p>
+                        <p>
+                            Sistemas como o <strong>SDP (Sistema de Distribuição de Pacientes)</strong> e plataformas para a área da saúde nascem dessa capacidade de entender a dor do negócio e traduzi-la em interfaces eficientes, seguras e amigáveis. Meu objetivo é continuar unindo essa sólida bagagem administrativa com o desenvolvimento de software para entregar resultados de alto impacto.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto mb-20 md:mb-32">
+            <div class="text-center mb-12">
+                <p class="font-body font-bold text-[10px] md:text-xs lg:text-sm uppercase tracking-widest text-on-surface-variant mb-2">Stack Tecnológico</p>
+                <h3 class="font-headline text-xl md:text-2xl font-bold text-white">Ferramentas que utilizo no dia a dia</h3>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-orange-500/50 group-hover:bg-orange-500/5 group-hover:-translate-y-1">
+                        <i class="devicon-html5-plain colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-orange-500 transition-colors">HTML5</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-blue-500/50 group-hover:bg-blue-500/5 group-hover:-translate-y-1">
+                        <i class="devicon-css3-plain colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-blue-500 transition-colors">CSS3</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-yellow-400/50 group-hover:bg-yellow-400/5 group-hover:-translate-y-1">
+                        <i class="devicon-javascript-plain colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-yellow-400 transition-colors">JavaScript</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-blue-400/50 group-hover:bg-blue-400/5 group-hover:-translate-y-1">
+                        <i class="devicon-typescript-plain colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-blue-400 transition-colors">TypeScript</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-emerald-400/50 group-hover:bg-emerald-400/5 group-hover:-translate-y-1">
+                        <i class="devicon-vuejs-plain colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-emerald-400 transition-colors">Vue.js</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-green-500/50 group-hover:bg-green-500/5 group-hover:-translate-y-1">
+                        <i class="devicon-nodejs-plain colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-green-500 transition-colors">Node.js</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-blue-500/50 group-hover:bg-blue-500/5 group-hover:-translate-y-1">
+                        <i class="devicon-python-plain colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-blue-500 transition-colors">Python</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-cyan-400/50 group-hover:bg-cyan-400/5 group-hover:-translate-y-1">
+                        <i class="devicon-tailwindcss-original colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-cyan-400 transition-colors">Tailwind CSS</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-orange-600/50 group-hover:bg-orange-600/5 group-hover:-translate-y-1">
+                        <i class="devicon-git-plain colored"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-orange-600 transition-colors">Git</span>
+                </div>
+
+                <div class="flex flex-col items-center gap-2 group">
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-xl bg-surface-container border border-outline-variant/20 flex items-center justify-center text-3xl md:text-4xl transition-all duration-300 group-hover:border-gray-300/50 group-hover:bg-gray-300/5 group-hover:-translate-y-1">
+                        <i class="devicon-github-original text-gray-200"></i>
+                    </div>
+                    <span class="text-[10px] md:text-xs font-mono text-on-surface-variant group-hover:text-gray-300 transition-colors">GitHub</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto mb-20 md:mb-32 relative">
+            <div class="mb-8 md:mb-10 text-center md:text-left flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <h2 class="font-headline text-2xl md:text-3xl font-bold text-white mb-2">Explore em Detalhes</h2>
+                    <div class="h-1 w-16 bg-primary mx-auto md:mx-0"></div>
+                </div>
+                <p class="text-on-surface-variant font-body text-sm md:text-base max-w-lg mx-auto md:mx-0">
+                    Um vislumbre das interfaces, painéis e sistemas que desenvolvi.
+                </p>
+            </div>
+
+            <div class="relative w-full aspect-video min-h-[250px] md:min-h-[auto] rounded-xl md:rounded-2xl overflow-hidden border border-outline-variant/20 shadow-2xl bg-surface-container-high group">
+                
+                <div id="slider-track" class="flex w-full h-full transition-transform duration-700 ease-in-out">
+                    
+                    <div class="w-full h-full flex-shrink-0 relative">
+                        <img src="img/prints/paineldoaluno.png" alt="Print do projeto" class="w-full h-full object-cover object-top">
+                        <div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-surface-container-high/40 to-transparent opacity-90 md:opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-4 md:p-8 lg:p-12">
+                            <span class="inline-block px-3 py-1 md:px-4 md:py-1 mb-2 md:mb-3 rounded-full bg-primary/20 text-primary text-[10px] md:text-xs font-bold uppercase tracking-widest backdrop-blur-sm border border-primary/30">LIBRAS Salvador</span>
+                            <h3 class="text-white font-headline font-extrabold text-xl md:text-3xl lg:text-4xl drop-shadow-md">Painel do Aluno</h3>
+                            <p class="text-on-surface-variant text-xs md:text-base mt-1 md:mt-2 max-w-2xl line-clamp-2 md:line-clamp-none">Interface principal onde os alunos acompanham seus cursos matriculados, apostilas disponíveis e certificados emitidos.</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full h-full flex-shrink-0 relative">
+                        <img src="img/prints/Dashboard.png" alt="Print do projeto" class="w-full h-full object-cover object-top">
+                        <div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-surface-container-high/40 to-transparent opacity-90 md:opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-4 md:p-8 lg:p-12">
+                            <span class="inline-block px-3 py-1 md:px-4 md:py-1 mb-2 md:mb-3 rounded-full bg-primary/20 text-primary text-[10px] md:text-xs font-bold uppercase tracking-widest backdrop-blur-sm border border-primary/30">SDP Hospitalar</span>
+                            <h3 class="text-white font-headline font-extrabold text-xl md:text-3xl lg:text-4xl drop-shadow-md">Dashboard de Triagem</h3>
+                            <p class="text-on-surface-variant text-xs md:text-base mt-1 md:mt-2 max-w-2xl line-clamp-2 md:line-clamp-none">Gestão inteligente de plantões hospitalares com distribuição balanceada de pacientes.</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full h-full flex-shrink-0 relative">
+                        <img src="img/prints/Prontuário.png" alt="Print do projeto" class="w-full h-full object-cover object-top">
+                        <div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-surface-container-high/40 to-transparent opacity-90 md:opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-4 md:p-8 lg:p-12">
+                            <span class="inline-block px-3 py-1 md:px-4 md:py-1 mb-2 md:mb-3 rounded-full bg-primary/20 text-primary text-[10px] md:text-xs font-bold uppercase tracking-widest backdrop-blur-sm border border-primary/30">Sistema Geriatria</span>
+                            <h3 class="text-white font-headline font-extrabold text-xl md:text-3xl lg:text-4xl drop-shadow-md">Prontuário Eletrônico</h3>
+                            <p class="text-on-surface-variant text-xs md:text-base mt-1 md:mt-2 max-w-2xl line-clamp-2 md:line-clamp-none">Acompanhamento clínico detalhado e seguro, focado no cuidado do paciente idoso.</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full h-full flex-shrink-0 relative">
+                        <img src="img/prints/agendamento.png" alt="Print do projeto" class="w-full h-full object-cover object-top">
+                        <div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-surface-container-high/40 to-transparent opacity-90 md:opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-4 md:p-8 lg:p-12">
+                            <span class="inline-block px-3 py-1 md:px-4 md:py-1 mb-2 md:mb-3 rounded-full bg-primary/20 text-primary text-[10px] md:text-xs font-bold uppercase tracking-widest backdrop-blur-sm border border-primary/30">Sistema Geriatria</span>
+                            <h3 class="text-white font-headline font-extrabold text-xl md:text-3xl lg:text-4xl drop-shadow-md">Tela Principal</h3>
+                            <p class="text-on-surface-variant text-xs md:text-base mt-1 md:mt-2 max-w-2xl line-clamp-2 md:line-clamp-none">Tela principal de agendamento de Consulta Drª Aisha.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button id="btn-prev" class="absolute left-2 md:left-4 top-1/2 -translate-y-1/2 w-8 h-8 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-surface/60 md:bg-surface/50 backdrop-blur border border-outline-variant/30 text-white hover:bg-primary hover:text-on-primary transition-all opacity-60 md:opacity-0 md:group-hover:opacity-100 focus:opacity-100 z-10">
+                    <svg class="w-4 h-4 md:w-6 md:h-6 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z"/></svg>
+                </button>
+                
+                <button id="btn-next" class="absolute right-2 md:right-4 top-1/2 -translate-y-1/2 w-8 h-8 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-surface/60 md:bg-surface/50 backdrop-blur border border-outline-variant/30 text-white hover:bg-primary hover:text-on-primary transition-all opacity-60 md:opacity-0 md:group-hover:opacity-100 focus:opacity-100 z-10">
+                    <svg class="w-4 h-4 md:w-6 md:h-6 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+                </button>
+
+            </div>
+        </section>
+
+        <section id="projetos" class="max-w-7xl mx-auto mb-20 md:mb-32 scroll-mt-32">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 md:gap-6 mb-10 md:mb-16 text-center md:text-left">
+                <div>
+                    <h2 class="font-headline text-3xl md:text-4xl font-bold text-white mb-2 md:mb-4">Projetos em Destaque</h2>
+                    <div class="h-1 w-16 md:w-20 bg-primary mx-auto md:mx-0"></div>
+                </div>
+                <div class="font-body font-bold text-[10px] md:text-xs lg:text-sm uppercase tracking-widest text-on-surface-variant">
+                    Explorando a Interseção entre Código e Design
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+                
+                <div class="md:col-span-8 group relative rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/15 flex flex-col transition-all duration-500 hover:border-primary/30">
+                    <div class="aspect-video md:aspect-[16/7] w-full overflow-hidden bg-white flex items-center justify-center p-6 md:p-8">
+                        <img class="w-3/4 md:w-2/3 object-contain group-hover:scale-105 transition-transform duration-700" alt="Logo LIBRAS Salvador" src="img/logo.png.png"/>
+                    </div>
+                    <div class="p-6 md:p-8 flex-1 flex flex-col justify-between bg-surface-container">
+                        <div>
+                            <div class="font-body font-bold text-[10px] md:text-xs tracking-widest text-primary uppercase mb-2 md:mb-3">Full Stack • Gestão Escolar</div>
+                            <h3 class="font-headline text-xl md:text-2xl font-bold text-white mb-3 md:mb-4">Sistema de Gestão LIBRAS Salvador</h3>
+                            <p class="text-on-surface-variant text-sm md:text-base mb-6 leading-relaxed max-w-xl">
+                                Desenvolvimento completo de um sistema de gerenciamento para a escola de LIBRAS. A plataforma conta com gestão de alunos, controle de cursos e módulos financeiros para administração da instituição.
+                            </p>
+                        </div>
+                        <a href="https://librasalvador.vercel.app/" target="_blank" class="self-start w-full sm:w-auto justify-center px-6 py-3 bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold font-body rounded-lg transition-transform hover:-translate-y-1 active:scale-95 flex items-center gap-2">
+                            Acessar Projeto
+                            <svg class="w-4 h-4 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 3v2h12.586l-14.293 14.293 1.414 1.414 14.293-14.293v12.586h2v-16z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-4 group relative rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/15 flex flex-col transition-all duration-500 hover:border-primary/30">
+                    <div class="aspect-video md:aspect-square w-full overflow-hidden bg-white flex items-center justify-center p-6 md:p-8">
+                        <img class="w-3/4 md:w-full object-contain group-hover:scale-105 transition-transform duration-700" alt="Logo Dra. Aishá Wenzinger" src="img/layout.png"/>
+                    </div>
+                    <div class="p-6 md:p-8 flex-1 flex flex-col justify-between bg-surface-container">
+                        <div>
+                            <div class="font-body font-bold text-[10px] md:text-xs tracking-widest text-primary uppercase mb-2 md:mb-3">Web App • Saúde</div>
+                            <h3 class="font-headline text-lg md:text-xl font-bold text-white mb-3 md:mb-4">Sistema Geriatria</h3>
+                            <div class="text-on-surface-variant text-xs md:text-sm mb-6 leading-relaxed space-y-3">
+                                <p>
+                                    <strong class="text-primary font-bold">Ecossistema de Cuidado:</strong> Um painel administrativo intuitivo para a Dra. Aisha gerenciar prontuários eletrônicos de forma segura.
+                                </p>
+                                <p>
+                                    <strong class="text-primary font-bold">Motor de Crescimento:</strong> Implementei um sistema de indicações inteligente que aplica regras de descontos de forma programática.
+                                </p>
+                            </div>
+                        </div>
+                        <a href="https://aishawenzinger.com.br/" target="_blank" class="self-start w-full sm:w-auto justify-center px-6 py-3 bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold font-body rounded-lg transition-transform hover:-translate-y-1 active:scale-95 flex items-center gap-2">
+                            Acessar Projeto
+                            <svg class="w-4 h-4 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 3v2h12.586l-14.293 14.293 1.414 1.414 14.293-14.293v12.586h2v-16z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-12 group relative rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/15 flex flex-col md:flex-row transition-all duration-500 hover:border-primary/30">
+                    <div class="md:w-1/2 aspect-video md:aspect-auto w-full overflow-hidden bg-white flex items-center justify-center p-6 md:p-8 border-b md:border-b-0 md:border-r border-outline-variant/15">
+                        <img class="w-1/2 md:w-2/3 object-contain group-hover:scale-105 transition-transform duration-700" alt="Logo do Sistema SDP" src="img/sdp.png"/>
+                    </div>
+                    <div class="p-6 md:p-12 md:w-1/2 flex flex-col justify-center bg-surface-container">
+                        <div>
+                            <div class="font-body font-bold text-[10px] md:text-xs tracking-widest text-primary uppercase mb-2 md:mb-3">HealthTech • Ferramenta Interna</div>
+                            <h3 class="font-headline text-2xl md:text-3xl font-bold text-white mb-3 md:mb-4">SDP - Sistema de Distribuição</h3>
+                            <p class="text-on-surface-variant text-sm md:text-lg mb-6 md:mb-8 leading-relaxed">
+                                Criado com o propósito de facilitar e trazer mais segurança à gestão de plantões hospitalares. O SDP é uma solução tecnológica focada em auxiliar os enfermeiros a distribuírem os pacientes entre os técnicos de enfermagem de forma inteligente e equilibrada.
+                            </p>
+                        </div>
+                        <a href="https://sdp-hospitalar.vercel.app/" target="_blank" class="self-start w-full sm:w-auto justify-center px-6 md:px-8 py-3 md:py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold font-body rounded-lg transition-transform hover:-translate-y-1 active:scale-95 flex items-center gap-2">
+                            Acessar Projeto
+                            <svg class="w-4 h-4 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 3v2h12.586l-14.293 14.293 1.414 1.414 14.293-14.293v12.586h2v-16z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="servicos" class="max-w-7xl mx-auto mb-20 md:mb-32 scroll-mt-32">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-white mb-4">Minhas Soluções</h2>
+                <div class="h-1 w-16 md:w-20 bg-primary mx-auto mb-4"></div>
+                <p class="text-on-surface-variant font-body text-sm md:text-base max-w-2xl mx-auto">
+                    Entregando o pacote completo para o seu negócio: da engenharia de software à identidade visual.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-surface-container border border-outline-variant/15 p-8 rounded-xl hover:border-primary/40 transition-colors duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 fill-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 10.935v2.131l-8 3.947v-2.23l5.64-2.783-5.64-2.79v-2.223l8 3.948zm-16 3.848l-5.64-2.783 5.64-2.79v-2.223l-8 3.948v2.131l8 3.947v-2.23zm7.047-10.783h-2.078l-4.011 16h2.073l4.016-16z"/></svg>
+                    </div>
+                    <h3 class="font-headline text-xl font-bold text-white mb-3">Desenvolvimento Web</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Criação de sites, portfólios e sistemas completos de gestão e saúde. Trabalho com tecnologias modernas para entregar performance e segurança.
+                    </p>
+                </div>
+
+                <div class="bg-surface-container border border-outline-variant/15 p-8 rounded-xl hover:border-primary/40 transition-colors duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 fill-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402m5.726-20.583c-2.203 0-4.446 1.042-5.726 3.238-1.285-2.206-3.522-3.248-5.719-3.248-3.183 0-7.281 2.117-7.281 7.191 0 5.359 6.846 11.019 13 16.002 6.154-4.983 13-10.643 13-16.002 0-5.074-4.098-7.181-7.274-7.181z"/></svg>
+                    </div>
+                    <h3 class="font-headline text-xl font-bold text-white mb-3">Design de Logos</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Criação de identidades visuais marcantes e profissionais que representam a essência da sua marca e conversam com o público.
+                    </p>
+                </div>
+
+                <div class="bg-surface-container border border-outline-variant/15 p-8 rounded-xl hover:border-primary/40 transition-colors duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 fill-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </div>
+                    <h3 class="font-headline text-xl font-bold text-white mb-3">Social Media</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Artes e posts estratégicos para redes sociais, garantindo que a sua presença online tenha um apelo visual moderno e alinhado.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-4xl mx-auto py-20 md:py-32 text-center border-t border-outline-variant/10">
+            <div class="inline-block p-4 mb-6 md:mb-8 glass-effect rounded-2xl border border-outline-variant/20">
+                <svg class="w-6 h-6 md:w-8 md:h-8 fill-[#76d6d5]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 10.935v2.131l-8 3.947v-2.23l5.64-2.783-5.64-2.79v-2.223l8 3.948zm-16 3.848l-5.64-2.783 5.64-2.79v-2.223l-8 3.948v2.131l8 3.947v-2.23zm7.047-10.783h-2.078l-4.011 16h2.073l4.016-16z"/></svg>
+            </div>
+            <h2 class="font-headline text-2xl md:text-4xl font-extrabold text-white mb-6 md:mb-8 tracking-tight italic px-4">
+                "O código é a poesia da era moderna, e eu escrevo com precisão."
+            </h2>
+            <div class="w-full h-px bg-gradient-to-r from-transparent via-outline-variant/30 to-transparent mb-6 md:mb-8"></div>
+            <p class="text-on-surface-variant font-body font-bold uppercase tracking-[0.2em] text-xs md:text-sm">Jeovan Bispo © 2026</p>
+        </section>
+    </main>
+
+    <footer class="bg-[#00142b] py-12 md:py-16 border-t border-outline-variant/10 shadow-inner">
+        <div class="flex flex-col md:flex-row justify-between items-center px-6 md:px-12 w-full gap-6 md:gap-8 max-w-screen-2xl mx-auto">
+            <div class="text-[#76d6d5] font-bold font-headline text-lg md:text-xl flex items-center gap-2 md:gap-3 p-2">
+                <img src="img/logo.png" alt="Logo de Jeovan Bispo" class="h-8 md:h-10 w-auto">
+                <span>Jeovan Bispo</span>
+            </div>
+            <div class="text-on-surface/60 font-body font-medium text-[10px] md:text-sm tracking-widest uppercase text-center px-4">
+                © 2026 Jeovan Bispo. Web Developer. Engineered for Precision.
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 md:gap-8">
+                <a class="group inline-flex items-center gap-2 text-[#d4e3ff]/70 font-body font-bold text-[10px] md:text-sm tracking-widest uppercase hover:text-[#76d6d5] transition-all duration-300 hover:-translate-y-0.5" href="https://github.com/Jeovanbsp" target="_blank">
+                    <i class="devicon-github-original text-xl"></i>
+                    <span class="underline decoration-[#008080] decoration-2 underline-offset-4 group-hover:decoration-[#76d6d5]">GitHub</span>
+                </a>
+                <a class="group inline-flex items-center gap-2 text-[#d4e3ff]/70 font-body font-bold text-[10px] md:text-sm tracking-widest uppercase hover:text-[#76d6d5] transition-all duration-300 hover:-translate-y-0.5" href="https://www.linkedin.com/in/jeovanbispo/" target="_blank">
+                    <i class="devicon-linkedin-plain text-xl"></i>
+                    <span class="underline decoration-[#008080] decoration-2 underline-offset-4 group-hover:decoration-[#76d6d5]">LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const track = document.getElementById('slider-track');
+            const btnPrev = document.getElementById('btn-prev');
+            const btnNext = document.getElementById('btn-next');
+            const slides = track.children;
+            const totalSlides = slides.length;
+            let currentIndex = 0;
+            let autoplayInterval;
+
+            function updateSliderPosition() {
+                track.style.transform = `translateX(-${currentIndex * 100}%)`;
+            }
+
+            function nextSlide() {
+                currentIndex = (currentIndex + 1) % totalSlides;
+                updateSliderPosition();
+            }
+
+            function prevSlide() {
+                currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+                updateSliderPosition();
+            }
+
+            function startAutoplay() {
+                autoplayInterval = setInterval(nextSlide, 6000); 
+            }
+
+            function resetAutoplay() {
+                clearInterval(autoplayInterval);
+                startAutoplay();
+            }
+
+            btnNext.addEventListener('click', () => {
+                nextSlide();
+                resetAutoplay();
+            });
+
+            btnPrev.addEventListener('click', () => {
+                prevSlide();
+                resetAutoplay();
+            });
+
+            startAutoplay();
+        });
+    </script>
+</body>
+</html>
